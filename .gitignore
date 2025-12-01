@@ -1,0 +1,12 @@
+# Build directory
+build/
+
+# Object files
+*.o
+
+# Executables
+type_manager
+test_type_manager
+
+# IDE
+.vscode/
